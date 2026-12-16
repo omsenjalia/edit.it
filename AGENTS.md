@@ -2,7 +2,18 @@
 
 ## Project
 
-edit.it builds a **video-editing skill** that drives **Blender MCP** as its render/animation engine (not three.js). End state: a skill that takes a video task, decomposes it, builds scenes in Blender via MCP, renders, and delivers video files.
+edit.it builds a **video-editing skill** that drives **Blender MCP** as its render/animation and editing engine (not three.js) — including Blender's scriptable VSE (Video Sequence Editor) for footage editing.
+
+**Audiences (in order):**
+1. **Vlog makers** — raw footage in → auto-edited video out.
+2. **Product owners** — product in → explainer or launch video out.
+3. **Video editors** — AI assistant that accelerates real editing work.
+
+**Flagship flows:**
+- **Flow A — raw footage auto-edit:** user hands raw footage + "watch it frame by frame and edit it." Skill analyzes footage, then automatically: hooks, cuts/pacing, b-roll selection, color correction, poppy sound effects/SFX, music. Outputs BOTH shortform (9:16) and longform (16:9) from one pass.
+- **Flow B — product video:** user describes a product → skill produces explainer or launch video (scenes built in Blender, rendered, sound designed).
+
+End state: a skill that takes a video task, decomposes it, executes via subagents, and delivers verified video files.
 
 ## RULE 1 — Decompose every task, execute with subagents (non-negotiable)
 

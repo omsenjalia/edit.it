@@ -4,12 +4,25 @@ Update at the end of every work session. Newest entries on top of each section.
 
 ## Goal
 
-Build a skill that performs video editing by driving **Blender MCP** (blender runs live, Python via `bpy`, render via Blender) instead of a three.js background renderer.
+Build a skill that performs video editing by driving **Blender MCP** (blender runs live, Python via `bpy`, VSE for footage editing, render via Blender) instead of a three.js background renderer.
+
+**Audiences:** vlog makers (raw footage → auto-edit), product owners (product → explainer/launch), video editors (AI assistant for real edit work).
+**Flow A:** raw footage → frame-by-frame analysis → hooks, cuts, b-roll, color correction, poppy SFX, music → shortform 9:16 + longform 16:9 in one pass.
+**Flow B:** product description → explainer/launch video (Blender-built scenes + sound design).
 
 ## Decisions
 
 - 2026-12-15: Repo initialized. Rendering engine = Blender MCP, explicitly NOT three.js.
 - 2026-12-15: Every task must be decomposed into small chunks and executed via subagents (see AGENTS.md Rule 1).
+
+## Research findings (2026-12-16, scope + prior-art round)
+
+- **Product spec written** (`docs/SPEC.md`): 3 audiences, Flow A 10-stage (acceptance signal each), Flow B 9-stage, Flow C assist-mode (EDL/FCPXML interchange), 8 non-goals, 6 open questions for user (platforms, footage cap, caption burn-in, language, GPU, TTS VO).
+- **Flow A engine split decided** (`research/blender-vse.md`, 35-row capability table): Blender VSE owns assembly/grading/titles/audio/export; ffmpeg keeps scene+silence detection, optical-flow retime, .cube LUTs (VSE has NO native LUT), hardware encode (no NVENC in API). Pin bpy API to 5.x `Strip`. Prior art to inspect: `BlenderMCP-VSE` fork (30+ VSE tools), `blender-vse-pipeline` skill.
+- **Auto-edit market gap confirmed** (`research/auto-edit-landscape.md`): all 10 products (OpusClip/Descript/Gling/TimeBolt/...) stop at transcript→cut→reframe→caption; NONE automate b-roll/color/sound = Flow A's exact territory. Order of operations locked: transcript → dead-air cuts → structure → picture craft → sound last. Perception math: 5-min vlog ≈30k video tokens OK; 60-min never raw (transcript 30× cheaper). Craft: 12 sourced rules (hook ≤3s, visual change every 2-4s, J/L-cuts, correction-before-grade). Sound: duck 15-25dB under voice, −14 LUFS/−1 dBTP YouTube verified.
+- **FinDecode-Reel-Skill found IN our repo** (`FinDecode-Reel-Skill/`, user-placed; report `research/findecode-reel-skill.md`): production manual for @findecode.in Hinglish fintech reels — ElevenLabs VO → silencedetect sentence cuts → cut-synced SFX → −14 LUFS → render → 3×3 contact-sheet QA. 13 steal items (sync snap, dual-polarity color, banned AI-slop gradients, 2-5 words/beat rule).
+- **motion-remix** (`research/motion-remix.md`): 3-day-old MIT Python+OpenCV template — adapt 4 micro-patterns (ONE cue list drives cuts AND SFX; named-frame preview; text-fit contract; audio length clamp), ignore as system (no lint/QA/schema).
+- **Instagram reel watched** (`reference/grammar/insta-reel-dgpy3pwgbiL.md`): 20.7s DSLABS reel, 13 shots ASL 1.6s, 3 whip-pans, faster-whisper Hindi VO + 83 burned-caption frames as ground truth. Structure: 0.25s artifact flash → question-hook → 6s demo → 6.6s uncut CTA.
 
 ## Research findings (2026-12-15, deep dive — 6 docs in `research/`)
 
@@ -25,6 +38,8 @@ Build a skill that performs video editing by driving **Blender MCP** (blender ru
 - 2026-12-15: Project structure created: AGENTS.md, MEMORY.md, README.md, docs/, reference/, .opencode/skills/. GitHub repo created.
 - 2026-12-15: Deep research complete — 5 parallel subagents → 6 docs in `research/` (~156KB, 180+ citations).
 - 2026-12-15: 4 reference videos downloaded + frame-analyzed, logged in `reference/README.md`.
+- 2026-12-16: Scope locked (3 audiences, 2 flows + Flow C assist). Research round 2: SPEC + VSE + auto-edit + FinDecode + motion-remix + reel = 6 new docs.
+- 2026-12-16: Canon grammar corpus 4/12 done (stripe, linear, figma, notion); 8 pending (anthropic, openai, apple, google, vander + 3 picks). GAP-REGISTER waits on corpus.
 
 ## Open tasks
 
