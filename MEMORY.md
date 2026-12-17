@@ -24,6 +24,12 @@ Build a skill that performs video editing by driving **Blender MCP** (blender ru
 - Method: ffmpeg `select='gt(scene,0.3)'` + `0.12` refine + hand-verified sub-cuts; contact-sheet tile reads + 960px detail frames (≥40 reads); faster-whisper `small.en` via ffmpeg-extracted wav (direct mp4 decode fails on PyAV `metadata_errors`), `silencedetect -40dB d=0.35`, `volumedetect`. All temp pulls/frames/transcripts deleted (340 MB freed).
 - Caveat: 0.3 threshold under-counts rapid micro-cut sequences (zoom ladder, strobe, lens morph) — pair 0.3 with 0.12 + manual verification on flow A/B cuts.
 
+## Research findings (2026-12-17, GAP-REGISTER — 10 new gaps, `research/GAP-REGISTER.md`)
+
+- Top 5 by leverage: **G1 technical-footage QC gate** (no tool scores raw clips for focus/exposure/shake; SPEC only flags audio) · **G2 Style-DNA conformance compiler + output QA** (16 rules from style target sit unconsumed; nothing scores rendered MP4 against style spec) · **G3 reference-to-caption-style transfer** (caption styling sold as presets; grammars hold exact cadence/geometry) · **G4 3D look-dev continuity tokens + lint** (parallel Blender subagents have no lens/light/material/world contract) · **G5 silence punctuation asset** (grammar films time muting/negative space; our audio gate is one −14 LUFS number).
+- Next 5: G6 platform-packaging QA · G7 loudness arc · G8 reference→grammar/constraint emitter · G9 keyword-emphasis selection · G10 open editing benchmark.
+- Rejected probes (already covered): preview-first, audio-first, dual-output coherence, b-roll/color absence, VSE constraints, reference motion clone, fresh-eyes critic, MCP statelessness.
+
 ## Research findings (2026-12-16, scope + prior-art round)
 
 - **Product spec written** (`docs/SPEC.md`): 3 audiences, Flow A 10-stage (acceptance signal each), Flow B 9-stage, Flow C assist-mode (EDL/FCPXML interchange), 8 non-goals, 6 open questions for user (platforms, footage cap, caption burn-in, language, GPU, TTS VO).
