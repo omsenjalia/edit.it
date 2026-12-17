@@ -15,6 +15,15 @@ Build a skill that performs video editing by driving **Blender MCP** (blender ru
 - 2026-12-15: Repo initialized. Rendering engine = Blender MCP, explicitly NOT three.js.
 - 2026-12-15: Every task must be decomposed into small chunks and executed via subagents (see AGENTS.md Rule 1).
 
+## Research findings (2026-12-17, launch-film grammar specs)
+
+- **4 launch-film grammar specs in `reference/grammar/`**: `anthropic.md` (pre-existing, 72s, 59 frame reads, untouched) + 3 new:
+  - `openai-sora2.md` — OpenAI "Sound on for Sora 2" (1PaoWKvcJP0, 133.65s, 90 shots, ASL 1.49s, opening 5.0s, text-only black cold open → crew inserts → Sam/Bill 2-voice → 3 vignette acts → stop-motion/stadium fast-cut → mid-film "Sora 2" card → no-VO night-car coda).
+  - `apple-iphone17pro.md` — Apple iPhone 17 Pro (TNhX1uR2vO8, 59.55s, 34 shots, ASL 1.75s, opening 3.0s, zero VO/music-only, macro+centered-claim card alternation, 11-cut zoom ladder 13MM→200MM in 4.1s, 9.5s black tail).
+  - `google-pixel9-gemini.md` — Made by Google Pixel 9 / Gemini (MsAPm8TCFhU, 201.59s, 121 shots, ASL 1.67s, opening 8.84s, repertory cast demo sketches: prompt→UI load→result held ≥2.5s, 11-step lens morph, 10-frame strobe, word-cloud spec field, 19.6s end card).
+- Method: ffmpeg `select='gt(scene,0.3)'` + `0.12` refine + hand-verified sub-cuts; contact-sheet tile reads + 960px detail frames (≥40 reads); faster-whisper `small.en` via ffmpeg-extracted wav (direct mp4 decode fails on PyAV `metadata_errors`), `silencedetect -40dB d=0.35`, `volumedetect`. All temp pulls/frames/transcripts deleted (340 MB freed).
+- Caveat: 0.3 threshold under-counts rapid micro-cut sequences (zoom ladder, strobe, lens morph) — pair 0.3 with 0.12 + manual verification on flow A/B cuts.
+
 ## Research findings (2026-12-16, scope + prior-art round)
 
 - **Product spec written** (`docs/SPEC.md`): 3 audiences, Flow A 10-stage (acceptance signal each), Flow B 9-stage, Flow C assist-mode (EDL/FCPXML interchange), 8 non-goals, 6 open questions for user (platforms, footage cap, caption burn-in, language, GPU, TTS VO).
@@ -40,6 +49,7 @@ Build a skill that performs video editing by driving **Blender MCP** (blender ru
 - 2026-12-15: 4 reference videos downloaded + frame-analyzed, logged in `reference/README.md`.
 - 2026-12-16: Scope locked (3 audiences, 2 flows + Flow C assist). Research round 2: SPEC + VSE + auto-edit + FinDecode + motion-remix + reel = 6 new docs.
 - 2026-12-16: Canon grammar corpus 4/12 done (stripe, linear, figma, notion); 8 pending (anthropic, openai, apple, google, vander + 3 picks). GAP-REGISTER waits on corpus.
+- 2026-12-17: Corpus COMPLETE — 15 specs in `reference/grammar/` (13 films + reel + style target + runway bonus). Style target decoded: @thejimmy.vision Pulse ad — locked laptop-frame camera, screen-in-frame cuts, green world + keyword pills, 16 Style DNA rules. GAP-REGISTER dispatched.
 
 ## Open tasks
 
