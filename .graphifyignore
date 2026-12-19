@@ -1,0 +1,27 @@
+# Generated / binary assets & media (never code)
+assets/**
+output/**
+testing/*/output/**
+testing/*/footage/**
+testing/footage/**
+graphify-out/**
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.blend
+*.blend1
+*.zip
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.svg
+*.ttf
+*.otf
+*.cube
+*.gif
+node_modules/**
+.venv/**
+__pycache__/**
+.git/**

@@ -63,6 +63,20 @@ Project-local skills live in `.opencode/skills/<skill-id>/SKILL.md`. Global skil
 - **Decisions go in writing.** Architecture choices land in MEMORY.md, not just chat.
 - **Reference videos are learning material.** When a task says "make it like X", study `reference/` first.
 
+## Code search — Graphify first, not grep
+
+This repo has a Graphify code graph at `graphify-out/graph.json` (rebuilt automatically on commit by git hooks; manual rebuild: `graphify update .`).
+
+- **Query structure from the graph before grepping.** MCP server `graphify` (tools: `query_graph`, `get_node`, `get_neighbors`, `affected`, `shortest_path`, `god_nodes`, `graph_stats`…) or CLI: `graphify query "<question>"`, `graphify def NAME`, `graphify callers NAME`, `graphify callees NAME`, `graphify outline FILE`, `graphify affected NAME`, `graphify explain NAME`.
+- **Use grep/read only** for exact literal strings, or files the graph does not cover (logs, media, generated output) — and after a graph lookup has failed to answer.
+- `graphify-out/` is generated: never hand-edit it.
+
+## Blender MCP
+
+- Addon `MCP for Blender` v2.9 is enabled in Blender 5.3; it auto-starts a socket on `127.0.0.1:9876` whenever the Blender **GUI** is open (not in `-b` background mode).
+- MCP server `blender` (package `blender-mcp`) is configured in `~/.free-pi/agent/mcp.json`; tools include `execute_blender_code`, `get_scene_info`, `look`, `search_assets`, `import_asset`.
+- Blender executable is not on PATH in Git Bash: use `"/c/Program Files/Blender Foundation/Blender 5.3/blender.exe"` for headless renders (`-b`).
+
 ## Memory
 
 Update `MEMORY.md` at the end of every work session: decisions made, progress, open tasks. Newest entries on top of each section.

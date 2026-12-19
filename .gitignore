@@ -23,3 +23,21 @@ node_modules/
 .idea/
 
 # Note: reference/ videos are intentionally NOT ignored — they are project material.
+
+# Testing harness artifacts (keep structure + docs, ignore footage/outputs/work)
+testing/footage/*
+!testing/footage/.gitkeep
+!testing/footage/README.md
+testing/*/footage/*
+!testing/*/footage/.gitkeep
+testing/*/output/*
+!testing/*/output/.gitkeep
+testing/*/work/
+
+# Local asset cache (1.9 GB of b-roll, .blend packs, fonts, SFX — local only)
+assets/
+
+# Testing runtime artifacts (already covered per-folder, belt & braces)
+testing/_eval/
+
+graphify-out/cache/
