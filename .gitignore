@@ -34,7 +34,8 @@ testing/*/output/*
 !testing/*/output/.gitkeep
 testing/*/work/
 
-# Local asset cache (1.9 GB of b-roll, .blend packs, fonts, SFX — local only)
+# Local asset cache (1.9 GB of b-roll, .blend packs, fonts, SFX — local only).
+# MANIFEST*.md files are force-added so the repo documents the cache.
 assets/
 
 # Testing runtime artifacts (already covered per-folder, belt & braces)
