@@ -186,15 +186,15 @@
     "semantic_hash": ""
   },
   "MEMORY.md": {
-    "mtime": 1797652037.1703725,
-    "seen": 1797652046.038639,
-    "ast_hash": "980bcd4d45ff62012f3f43ac7b4a283d",
+    "mtime": 1797667109.113427,
+    "seen": 1797677961.6272993,
+    "ast_hash": "3d6f16b3d531051d7520f65235e1ba03",
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797314835.6320584,
-    "seen": 1797651945.5090632,
-    "ast_hash": "4b3f28ca8a64ec1e73cfc6d6b408d726",
+    "mtime": 1797677705.98502,
+    "seen": 1797677961.6272993,
+    "ast_hash": "cee86cb45c70f9c3647de7c71ab0b48d",
     "semantic_hash": ""
   },
   "docs/SKILL-STANDARD.md": {
@@ -234,9 +234,9 @@
     "semantic_hash": ""
   },
   "testing/1-legacy/RUNLOG.md": {
-    "mtime": 1797651739.3159811,
-    "seen": 1797651945.5090632,
-    "ast_hash": "a86dd677412145de9f94e55c04dba269",
+    "mtime": 1797669370.944961,
+    "seen": 1797677961.6272993,
+    "ast_hash": "990f23787bf04f8aa904f39b7d8b31b9",
     "semantic_hash": ""
   },
   "testing/2-cinetic-v3/.opencode/skills/cinetic-studio/LICENSE.txt": {
@@ -249,30 +249,6 @@
     "mtime": 1797651686.218736,
     "seen": 1797651945.5090632,
     "ast_hash": "634bfac7b36cbfb521f460a436f37df7",
-    "semantic_hash": ""
-  },
-  "testing/2-cinetic-v3/.opencode/skills/cinetic-studio/assets/listen.html": {
-    "mtime": 1797651686.108318,
-    "seen": 1797651945.5090632,
-    "ast_hash": "01a3c677cb9207080a2328f6a7f74468",
-    "semantic_hash": ""
-  },
-  "testing/2-cinetic-v3/.opencode/skills/cinetic-studio/assets/pair.html": {
-    "mtime": 1797651686.0565286,
-    "seen": 1797651945.5090632,
-    "ast_hash": "44b56b8d4762ebef3ea4a741ce8cc324",
-    "semantic_hash": ""
-  },
-  "testing/2-cinetic-v3/.opencode/skills/cinetic-studio/assets/review.html": {
-    "mtime": 1797651686.0760362,
-    "seen": 1797651945.5090632,
-    "ast_hash": "4f14a4e6d336812e6b4e62c77f09b416",
-    "semantic_hash": ""
-  },
-  "testing/2-cinetic-v3/.opencode/skills/cinetic-studio/assets/script.html": {
-    "mtime": 1797651686.1370547,
-    "seen": 1797651945.5090632,
-    "ast_hash": "0ff658924cc6c7d0fd31635e5256f8d1",
     "semantic_hash": ""
   },
   "testing/2-cinetic-v3/.opencode/skills/cinetic-studio/references/directing.md": {
@@ -312,9 +288,9 @@
     "semantic_hash": ""
   },
   "testing/2-cinetic-v3/RUNLOG.md": {
-    "mtime": 1797651739.3172708,
-    "seen": 1797651945.5090632,
-    "ast_hash": "b6f91a7700803dc7e8b8846f29fe80e2",
+    "mtime": 1797665417.0626469,
+    "seen": 1797677961.6272993,
+    "ast_hash": "5b13e3bd5989c9bbc9a446a6780b5e79",
     "semantic_hash": ""
   },
   "testing/3-absorbed/.opencode/skills/editit-studio/LICENSE.txt": {
@@ -378,21 +354,273 @@
     "semantic_hash": ""
   },
   "testing/3-absorbed/RUNLOG.md": {
-    "mtime": 1797651739.3182764,
-    "seen": 1797651945.5090632,
-    "ast_hash": "180cbc086d6dcfdf0bf6d74674cfaf7f",
+    "mtime": 1797664682.3621,
+    "seen": 1797677961.6272993,
+    "ast_hash": "fe17002deae480aa72fe222f319f14f0",
     "semantic_hash": ""
   },
   "testing/BRIEF.md": {
-    "mtime": 1797651739.3119726,
-    "seen": 1797651945.5090632,
-    "ast_hash": "4f896a39b498c829f00b62cf14fc6adc",
+    "mtime": 1797652417.621122,
+    "seen": 1797677961.6272993,
+    "ast_hash": "d61f7b88d609e79bf5a71217358f46df",
     "semantic_hash": ""
   },
   "testing/README.md": {
-    "mtime": 1797651739.3119726,
-    "seen": 1797651945.5090632,
-    "ast_hash": "26f61d198d6b03797b12d9910bea10df",
+    "mtime": 1797667110.9642472,
+    "seen": 1797677961.6272993,
+    "ast_hash": "43f523197dac6613f9dc4bc715c47c92",
+    "semantic_hash": ""
+  },
+  "testing/1-legacy/.pi/mcp.json": {
+    "mtime": 1797652500.158282,
+    "seen": 1797677961.6272993,
+    "ast_hash": "4c1a430cecca21c92923157ccee41352",
+    "semantic_hash": ""
+  },
+  "testing/2-cinetic-v3/.pi/mcp.json": {
+    "mtime": 1797652500.2101185,
+    "seen": 1797677961.6272993,
+    "ast_hash": "4c1a430cecca21c92923157ccee41352",
+    "semantic_hash": ""
+  },
+  "testing/3-absorbed/.pi/mcp.json": {
+    "mtime": 1797652500.2590833,
+    "seen": 1797677961.6272993,
+    "ast_hash": "4c1a430cecca21c92923157ccee41352",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/craft/catalog.json": {
+    "mtime": 1797666204.2970452,
+    "seen": 1797677961.6272993,
+    "ast_hash": "188600d0e69671fdeee751b13443f65c",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/style_dna.schema.json": {
+    "mtime": 1797667061.0515902,
+    "seen": 1797677961.6272993,
+    "ast_hash": "431d44c5b521da0b97c71ec590b66957",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/_editit.py": {
+    "mtime": 1797666239.4730957,
+    "seen": 1797677961.6272993,
+    "ast_hash": "2ab10f9fefd342923cb4b454e27df87c",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_asr.py": {
+    "mtime": 1797666440.1476974,
+    "seen": 1797677961.6272993,
+    "ast_hash": "f9871002654c4092742cc3ad741ce54b",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_assemble.py": {
+    "mtime": 1797666637.2017868,
+    "seen": 1797677961.6272993,
+    "ast_hash": "f93400a617b04299e8766c36805f6f19",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_conform.py": {
+    "mtime": 1797666504.4390676,
+    "seen": 1797677961.6272993,
+    "ast_hash": "c97d1f8d4c5edb19041934fb2de40971",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_intake.py": {
+    "mtime": 1797666415.7623978,
+    "seen": 1797677961.6272993,
+    "ast_hash": "86b854a4c9df9e6a05ddbe1a59d4d4d7",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_lint.py": {
+    "mtime": 1797666527.059514,
+    "seen": 1797677961.6272993,
+    "ast_hash": "31adf1b713e46e21d5befe7664b141ef",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_mix.py": {
+    "mtime": 1797666821.0205276,
+    "seen": 1797677961.6272993,
+    "ast_hash": "ddfdc8df2b7b14d98ad020e8efba2a8a",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_qc.py": {
+    "mtime": 1797666606.4473813,
+    "seen": 1797677961.6272993,
+    "ast_hash": "ba5eda989fe302f3427b3954fc231279",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/editit_sfx.py": {
+    "mtime": 1797666549.8531802,
+    "seen": 1797677961.6272993,
+    "ast_hash": "9764cdc1135bc7302856c456ab29f6e3",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/fx.py": {
+    "mtime": 1797666204.5133812,
+    "seen": 1797677961.6272993,
+    "ast_hash": "4244bebe04deb745898ef22e8f2cd3c8",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/fx_preview.py": {
+    "mtime": 1797666204.5403664,
+    "seen": 1797677961.6272993,
+    "ast_hash": "78e1b4e4d47764505a16adc21e8d2171",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/kinetic.py": {
+    "mtime": 1797666204.5697227,
+    "seen": 1797677961.6272993,
+    "ast_hash": "94e01fd831ec8dc341f9e9a3a00568fe",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/lettering.py": {
+    "mtime": 1797666204.5976062,
+    "seen": 1797677961.6272993,
+    "ast_hash": "658ce9acdf658a87073a9494839bdf99",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/listen.py": {
+    "mtime": 1797666204.6288633,
+    "seen": 1797677961.6272993,
+    "ast_hash": "4f4ef55901508d43e9e9de3486af9aba",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/motion.py": {
+    "mtime": 1797666204.657979,
+    "seen": 1797677961.6272993,
+    "ast_hash": "40967d6247b7e37edfce1159db4b8123",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/review.py": {
+    "mtime": 1797666204.6749792,
+    "seen": 1797677961.6272993,
+    "ast_hash": "601cfc4f27bc7253c033eff5aeb586b0",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/rhythm.py": {
+    "mtime": 1797666204.7070367,
+    "seen": 1797677961.6272993,
+    "ast_hash": "916e83e8504614c26d7f2369345f493f",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/sound.py": {
+    "mtime": 1797666204.7393322,
+    "seen": 1797677961.6272993,
+    "ast_hash": "627def4a848030467c1da2016382860a",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/stage.py": {
+    "mtime": 1797666204.7688227,
+    "seen": 1797677961.6272993,
+    "ast_hash": "140cf4e06be177a995ccb389a954edd6",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/study.py": {
+    "mtime": 1797666204.8026848,
+    "seen": 1797677961.6272993,
+    "ast_hash": "ff103662a422b73782cce690cbde7db8",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/scripts/tempo.py": {
+    "mtime": 1797666204.8187716,
+    "seen": 1797677961.6272993,
+    "ast_hash": "3d5fb5b0e4edf51acc358d5cd9f7424b",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.pi/mcp.json": {
+    "mtime": 1797666204.9225838,
+    "seen": 1797677961.6272993,
+    "ast_hash": "4c1a430cecca21c92923157ccee41352",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/LICENSE.txt": {
+    "mtime": 1797666204.1988115,
+    "seen": 1797677961.6272993,
+    "ast_hash": "2bfaac20bf8bb0feab62c3483ece617e",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/SKILL.md": {
+    "mtime": 1797667007.8488238,
+    "seen": 1797677961.6272993,
+    "ast_hash": "5ec82bf2672351c58e2dc17ffbcd79f0",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/UPSTREAM.md": {
+    "mtime": 1797666204.2414708,
+    "seen": 1797677961.6272993,
+    "ast_hash": "f42296daed57db0eedc3582e9b028c92",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/V2-CHANGES.md": {
+    "mtime": 1797667061.262884,
+    "seen": 1797677961.6272993,
+    "ast_hash": "3dcb2741d403b9d755ec88f6b2ec3fed",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/craft/directing.md": {
+    "mtime": 1797666204.33542,
+    "seen": 1797677961.6272993,
+    "ast_hash": "ff935d8558e7c231a1c67d840cad7abd",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/craft/effects.md": {
+    "mtime": 1797666204.3666127,
+    "seen": 1797677961.6272993,
+    "ast_hash": "41ed24e0d0ecf365044600829df6f348",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/craft/launch.md": {
+    "mtime": 1797666204.3965194,
+    "seen": 1797677961.6272993,
+    "ast_hash": "34630885ac6a70df28480f8fc807ac43",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/craft/tools.md": {
+    "mtime": 1797666204.4217355,
+    "seen": 1797677961.6272993,
+    "ast_hash": "04d02aabd7fe073d7b1084208ccbccac",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/craft/type-and-vfx.md": {
+    "mtime": 1797666204.4494927,
+    "seen": 1797677961.6272993,
+    "ast_hash": "51b9361ea9a30211014a8e99abe870af",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/pipeline.md": {
+    "mtime": 1797667085.1510756,
+    "seen": 1797677961.6272993,
+    "ast_hash": "72eae921b2f6e47bc2f8377bd99e9ea9",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/timeline-schema.md": {
+    "mtime": 1797667060.5212607,
+    "seen": 1797677961.6272993,
+    "ast_hash": "13b63c56795c74c3f997a8bd10d98d54",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/.opencode/skills/editit-studio/references/tools-editit.md": {
+    "mtime": 1797667060.7586055,
+    "seen": 1797677961.6272993,
+    "ast_hash": "86bb1f4d5e5d6dde1bd786e67b3beb46",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/CASE.md": {
+    "mtime": 1797667084.6667652,
+    "seen": 1797677961.6272993,
+    "ast_hash": "bf2f9bc51f65681d4875b99202670c09",
+    "semantic_hash": ""
+  },
+  "testing/4-absorbed-v2/RUNLOG.md": {
+    "mtime": 1797675988.6166656,
+    "seen": 1797677961.6272993,
+    "ast_hash": "21a8e3ac3c76b8145dabce46b14a91b1",
+    "semantic_hash": ""
+  },
+  "testing/RUN_PROMPT.md": {
+    "mtime": 1797652678.3021376,
+    "seen": 1797677961.6272993,
+    "ast_hash": "80932f81de7fc669b7688471090f51f9",
     "semantic_hash": ""
   }
 }
